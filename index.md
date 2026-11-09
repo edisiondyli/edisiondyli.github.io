@@ -29,6 +29,10 @@ I am a second-year PhD student of the [Physical Automation Intelligence(PHAI) La
 
 {% include_relative _includes/services.md %}
 
+## Student Mentoring
+- [Lulin Liu](https://lulinliu.github.io/), University of Minnesota, Twin Cities
+- Jichen Chai, Undergraduate student, Georgia Institute of Technology
+
 ## Honors and Contests
 - Second Prize, National Undergraduate Mathematical Contest in Modeling (China), 2021
 - Merit Student Scholarship, Northeast Agricultural University (2 times), 2019-2022
