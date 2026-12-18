@@ -4,14 +4,16 @@ main:
 
   - title: Disentangling Task-Relevant Latent Dynamics for Reward Modeling
     authors: <strong>Dayou Li</strong>*, Jionghao Wang*, Peihao Wang, Jiuzhou Lei, Hao Wang, Jichen Chai, Hezhen Hu, Minghui Zheng, Zhangyang Wang, Xin Li, Wenping Wang, Zhiwen Fan†
-    conference_short: arXiv
+    conference_short: ICLR
+    conference: International Conference on Learning Representations <strong>(ICLR)</strong>, 2027.
     pdf: https://arxiv.org/abs/2610.14159
     page: https://ditarr.github.io/
     image: ./assets/img/pub_ditar.jpg
 
   - title: 'TouchScale: 500 Hours of Human Vision and Touch for Visual-Tactile Learning'
     authors: <strong>Dayou Li</strong>*, Hao Wang*, Qianqian Yang*, Zihao Zhu*, Haoquan Fang, Ziyao Zeng, Yan Han, Zihan Wang, Yan Wang, Baoru Huang, Dilin Wang, Kenji Shimada, Yiyue Luo, Manling Li, Teresa Lv, Mustafa Mukadam, Rakesh Ranjan, Ruohan Zhang, Qi He, Changliu Liu, Xu Chen, Marco Pavone, Bangya Liu, Jiachen Li, Masayoshi Tomizuka, Zhiwen Fan†
-    conference_short: arXiv
+    conference_short: ICLR
+    conference: International Conference on Learning Representations <strong>(ICLR)</strong>, 2027.
     pdf: https://arxiv.org/abs/2610.10288
     page: https://touch-scale.github.io/
     image: ./assets/img/pub_touchscale.jpg

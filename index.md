@@ -18,6 +18,7 @@ I am a second-year PhD student of the [Physical Automation Intelligence(PHAI) La
 
 
 ## News
+- **[Dec. 2026]** Two papers (DiTAR and TouchScale) got accepted to ICLR 2027.
 - **[Jun. 2026]** 1 ECCV and 1 IROS papers got accepted.
 - **[Feb. 2026]** One paper is accepted to CVPR 2026 Findings.
 - **[Jun. 2024]** Two papers are accepted to IROS 2024.
